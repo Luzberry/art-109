@@ -1,0 +1,107 @@
+/* ------Color Palette------ */
+
+:root {
+    --bg-color: rgb(229, 235, 238);
+    --font: rgb(22, 21, 21); 
+    --accent: rgb(38, 93, 126);
+    --dark: rgb(16, 15, 54);
+
+}
+
+
+
+/* --------CSS reset-------- */
+
+
+/* Change box-sizing default to border-box */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+/* respect user font size preferences */
+html {
+    font-size: 100%;
+}
+
+/* make images responsive */
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+
+/* -------General CSS------- */
+
+.main-title{
+    text-align: center;
+}
+
+.main-title h1 {
+    font-size: 250px;
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+
+
+.button-div {
+    text-align: center;
+}
+
+.button {
+    color: black;
+    /* background-color: darksalmon; */
+    padding: 15px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+    transition: .5s;
+    font-size: 50px;
+    margin: 50px 0px auto;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.button:hover {
+    /* background-color: dodgerblue; */
+    color: black;
+    transform: scale(1.5);
+}
+
+.paper-airplane {
+    animation: translate 5s infinite;
+    border-radius: 50px;
+}
+
+@keyframes translate {
+    0% {transform: translate(-1000px, 0px);}
+    100% {transform: translate(1550px, 0px);}
+}
+
+.post-it img {
+    margin: 225px 650px 300px auto;
+    padding: 50px auto;
+    position: relative;
+}
+
+main {
+    margin: 200px 175px auto;
+    padding: 100px auto;
+
+}
+
+.test {
+    font-size: 50px;
+    text-align: center;
+}
