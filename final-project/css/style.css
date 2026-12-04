@@ -1,8 +1,9 @@
 /* ------Color Palette------ */
 
 :root {
-    --bg-color: rgb(229, 235, 238);
-    --font: rgb(22, 21, 21); 
+    --bg-color: rgb(48, 156, 124);
+    --font: rgb(22, 21, 21);
+    --font-transparent: rgba(0, 0, 0, 0);
     --accent: rgb(38, 93, 126);
     --dark: rgb(16, 15, 54);
 
@@ -45,13 +46,18 @@ img {
 
 /* -------General CSS------- */
 
-.main-title{
+body {
+    background-color: var(--bg-color);
+}
+
+.main-title {
     text-align: center;
+    color: var(--font);
 }
 
 .main-title h1 {
     font-size: 250px;
-    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
 }
 
 
@@ -61,8 +67,7 @@ img {
 }
 
 .button {
-    color: black;
-    /* background-color: darksalmon; */
+    color: var(--font);
     padding: 15px;
     border-radius: 10px;
     text-decoration: none;
@@ -74,29 +79,53 @@ img {
 }
 
 .button:hover {
-    /* background-color: dodgerblue; */
-    color: black;
+    color: var(--font);
     transform: scale(1.5);
 }
 
 .paper-airplane {
     animation: translate 5s infinite;
-    border-radius: 50px;
+    /* border-radius: 50px; */
 }
 
 @keyframes translate {
-    0% {transform: translate(-1000px, 0px);}
-    100% {transform: translate(1550px, 0px);}
+    0% {
+        transform: translate(-1000px, 0px);
+    }
+
+    100% {
+        transform: translate(1950px, 0px);
+    }
+}
+
+.post-it {
+    transition: 0.5s;
+
+    margin: 100px 860px auto;
+    padding: 100px auto;
+
+    color: var(--font-transparent);
+}
+
+.post-it p {
+
+    top: 60px;
+    left: 85px;
+    position: relative;
+
 }
 
 .post-it img {
-    margin: 225px 650px 300px auto;
-    padding: 50px auto;
-    position: relative;
+    position: absolute;
+}
+
+.post-it:hover {
+    transform: scale(3);
+    color: var(--font);
 }
 
 main {
-    margin: 200px 175px auto;
+    margin: 600px 375px 125px 375px;
     padding: 100px auto;
 
 }
@@ -104,4 +133,5 @@ main {
 .test {
     font-size: 50px;
     text-align: center;
+    margin-top: 450px
 }
